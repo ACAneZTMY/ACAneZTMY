@@ -60,3 +60,14 @@ SEASON 1
 </table></escape>
 
 SEASON 2
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/f4c9eae951c3715f5b8f83c02b6b822b84579347/zutomayocard_2nd_1.jpg" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/f4c9eae951c3715f5b8f83c02b6b822b84579347/zutomayocard_2nd_2.jpg" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/f4c9eae951c3715f5b8f83c02b6b822b84579347/zutomayocard_2nd_3.jpg" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/f4c9eae951c3715f5b8f83c02b6b822b84579347/zutomayocard_2nd_4.jpg" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/f4c9eae951c3715f5b8f83c02b6b822b84579347/zutomayocard_2nd_8.jpg" width="150"></td>
+</tr>
+</table>
+
