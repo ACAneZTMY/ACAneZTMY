@@ -22,3 +22,7 @@ Thank you for visiting my profile! ♡
 
 
 ୨ৎ MY ZUTOMAYO BEST CARD I HAD ♡
+
+SEASON 1
+
+![Christmas Card](https://github.com/ACAneZTMY/ACAneZTMY/blob/main/zutomayocard_1st_1.jpg?raw=true)
