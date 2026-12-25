@@ -132,8 +132,7 @@ SEASON 3
     <td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/97f6a296447b8cda3ef4b522ef943f1561ea6518/zutomayocard_3rd_21.jpg" width="150"></td>
     <td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/97f6a296447b8cda3ef4b522ef943f1561ea6518/zutomayocard_3rd_22.jpg" width="150"></td>
     <td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/97f6a296447b8cda3ef4b522ef943f1561ea6518/zutomayocard_3rd_23.jpg" width="150"></td>
-    <td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/97f6a296447b8cda3ef4b522ef943f1561ea6518/zutomayocard_3rd_9.jpg" width="150"></td>
-    <td><img src="https://raw.githubusercontent.com/ACAneZTMY/ACAneZTMY/97f6a296447b8cda3ef4b522ef943f1561ea6518/zutomayocard_3rd_10.jpg" width="150"></td>
+    <td><img 
   </tr>
 </table>
 
