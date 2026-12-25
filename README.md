@@ -1,16 +1,24 @@
-## Hi there 👋
+୨ৎ 𓂃 ABOUT ME ♡
 
-<!--
-**ACAneZTMY/ACAneZTMY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✦ Name : ZhaoLiJie
+✦ Age : 18+
+✦ Birthday : 20/1
+✦ Pronouns : She/her
+✦ Hobbies : Play Ponytown or League of legends
+✦ Likes : Zutomayo and ACAね
+✦ Dislikes : Someone who uses profanity
+✦ Favorite color : Purple and Cyan
 
-Here are some ideas to get you started:
+୨ৎ A LITTLE INTRODUCTION
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hello! Welcome to my GitHub profile.
+I'm JieJie, a person who enjoys exploring new things, discovering interesting ideas, and spending time on my hobbies.
+
+I love @HeikoYumeko and I'm always happy to learn something new.
+
+Thank you for visiting my profile! ♡
+
+꒰ა Have a lovely day! ໒꒱
+
+
+୨ৎ MY ZUTOMAYO BEST CARD I HAD ♡
