@@ -58,3 +58,5 @@ SEASON 1
 <td><img src="https://github.com/ACAneZTMY/ACAneZTMY/raw/main/zutomayocard_1st_28.jpg" width="150"></td>
 </tr>
 </table></escape>
+
+SEASON 2
