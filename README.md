@@ -27,3 +27,4 @@ SEASON 1
 
 ![Christmas Card](https://github.com/ACAneZTMY/ACAneZTMY/blob/main/zutomayocard_1st_1.jpg?raw=true)
 ![Christmas Card](https://github.com/ACAneZTMY/ACAneZTMY/blob/main/zutomayocard_1st_2.jpg?raw=true)
+![Christmas Card](https://github.com/ACAneZTMY/ACAneZTMY/blob/main/zutomayocard_1st_3.jpg?raw=true)
